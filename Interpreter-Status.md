@@ -96,5 +96,5 @@ Note: Interpreters tagged as "appears to be unmaintained" may simply be in a dor
 ### TADS
 * Both TADS 2 and TADS 3 are maintained.
 * Source is available from the [TADS page](http://www.tads.org/).
-* Ports for (curses)[http://www.tads.org/frobtads.htm] and [Qt](http://qtads.sourceforge.net/) are also maintained.
+* Ports for [curses](http://www.tads.org/frobtads.htm) and [Qt](http://qtads.sourceforge.net/) are also maintained.
 * The Glk port appears to have been done for Gargoyle.
