@@ -57,9 +57,9 @@ Note: Interpreters tagged as "appears to be unmaintained" may simply be in a dor
 * Includes Glk support.
 
 ### Hugo
-* Appears to be maintained.
-* See the [Hugo Bitbucket page](https://bitbucket.org/0branch/hugo-unix).
-* Repository last updated 2016-04-01.
+* Somewhat maintained - patches will be merged in, but @curiousdannii may not know how to fix all bugs
+* See [@curiousdannii's GitHub page](https://github.com/curiousdannii/hugo).
+* Repository last updated 2017-04-04.
 
 ### JACL
 * Appears to be unmaintained.
