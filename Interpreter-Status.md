@@ -25,8 +25,8 @@ Note: Interpreters tagged as "appears to be unmaintained" may simply be in a dor
 * Latest release appears to be 2.8.6, in 2001.
 
 ### Alan 3
-* Appears to be maintained, but source code is unavailable.
-* Available to some degree at the official [Alan page](https://www.alanif.se).
+* Maintained.
+* Available at the official [Alan page](https://www.alanif.se), and at the [Bitbucket repo](https://bitbucket.org/alanif/alan).
 * Unclear where the source for the Gargoyle version came from.
 
 ### Bocfel
