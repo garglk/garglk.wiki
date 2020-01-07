@@ -66,8 +66,8 @@ Note: Interpreters tagged as "appears to be unmaintained" may simply be in a dor
 * The [archived version of JACL on Google Code](https://code.google.com/archive/p/jacl/downloads) has the last release as 2.8.4 from 2010, although the SVN source is at 2.9.0, and that appears to be what Gargoyle is using.  The last commit was on 2014-11-17.
 
 ### Level 9
-* Appears to be unmaintained.
-* Available at the [IF Archive](https://www.ifarchive.org/indexes/if-archiveXlevel9XinterpretersXlevel9.html).
+* Maintained.
+* Available at the [Level9 GitHub page](https://github.com/DavidKinder/Level9)
 * Latest release is 5.1 from 2011.
 * Includes Glk support.
 
