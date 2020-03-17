@@ -1,6 +1,3 @@
-Setting Up Games
-================
-
 So, you've acquired a work of interactive fiction,
 and you'd like to play it in Gargoyle.
 Interactive fiction works have been published in many forms over the decades,
