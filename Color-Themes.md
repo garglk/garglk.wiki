@@ -61,7 +61,7 @@ windowcolor ffffcc
 caretcolor 000000
 morecolor 000000
 tcolor * 000000 ffffcc
-gcolor * 606060 ffffcc
+gcolor * 000000 ffffcc
 ```
 
 # White on Blue
