@@ -8,7 +8,9 @@ Some examples:
 
 ```
 windowcolor   31363b
+bordercolor   000000
 caretcolor    e7e8e9
+linkcolor     1d99f3
 morecolor     00cc00
 tcolor * e7e8e9 31363b
 gcolor * e7e8e9 31363b
@@ -20,7 +22,9 @@ gcolor * e7e8e9 31363b
 
 ```
 windowcolor   232629
+bordercolor   000000
 caretcolor    e7e8e9
+linkcolor     1d99f3
 morecolor     00cc00
 tcolor * e7e8e9 232629
 gcolor * e7e8e9 232629
@@ -32,7 +36,9 @@ gcolor * e7e8e9 232629
 
 ```
 windowcolor   4d4d4f
+bordercolor   000000
 caretcolor    ffffff
+linkcolor     bbbbff
 morecolor     ffddaa
 tcolor * ffffff 4d4d4f
 tcolor 8 ddffdd 4d4d4f
@@ -44,9 +50,11 @@ gcolor * 333333 ffffff
 ![Lectrote Sepia](https://github.com/garglk/assets/blob/themes/Lectrote%20Sepia.png)
 
 ```
-windowcolor f4ede1
-caretcolor 000000
-morecolor 442200
+windowcolor   f4ede1
+bordercolor   000000
+caretcolor    000000
+linkcolor     0000ee
+morecolor     442200
 tcolor * 000000 f4ede1
 tcolor 8 004400 f4ede1
 gcolor * fffff4 886644
@@ -57,9 +65,11 @@ gcolor * fffff4 886644
 ![Zoom](https://github.com/garglk/assets/blob/themes/Zoom.png)
 
 ```
-windowcolor ffffcc
-caretcolor 000000
-morecolor 000000
+windowcolor   ffffcc
+bordercolor   000000
+caretcolor    000000
+linkcolor     0000ee
+morecolor     000000
 tcolor * 000000 ffffcc
 gcolor * 000000 ffffcc
 ```
@@ -69,9 +79,11 @@ gcolor * 000000 ffffcc
 ![White on Blue](https://github.com/garglk/assets/blob/themes/White%20on%20Blue.png)
 
 ```
-windowcolor 0000ff
-caretcolor ffffff
-morecolor ffffff
+windowcolor   0000ff
+bordercolor   000000
+caretcolor    ffffff
+linkcolor     000060
+morecolor     ffffff
 tcolor * ffffff 0000ff
 gcolor * ffffff 0000ff
 ```
@@ -82,9 +94,11 @@ gcolor * ffffff 0000ff
 ![Pencil on Paper](https://github.com/garglk/assets/blob/themes/Pencil%20on%20Paper.png)
 
 ```
-windowcolor ffffef
-caretcolor 505050
-morecolor 505050
+windowcolor   ffffef
+bordercolor   000000
+caretcolor    505050
+linkcolor     0000ee
+morecolor     505050
 tcolor * 505050 ffffef
 gcolor * 505050 ffffef
 ```
