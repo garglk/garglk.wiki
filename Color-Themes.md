@@ -79,13 +79,13 @@ gcolor * 000000 ffffcc
 ![White on Blue](https://github.com/garglk/assets/blob/themes/White%20on%20Blue.png)
 
 ```
-windowcolor   0000ff
+windowcolor   0000aa
 bordercolor   000000
 caretcolor    ffffff
 linkcolor     000060
 morecolor     ffffff
-tcolor * ffffff 0000ff
-gcolor * ffffff 0000ff
+tcolor * ffffff 0000aa
+gcolor * ffffff 0000aa
 ```
 
 
